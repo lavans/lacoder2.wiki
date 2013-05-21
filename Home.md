@@ -1,0 +1,1 @@
+Welcome to the lacoder2 wiki!
