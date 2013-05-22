@@ -13,7 +13,7 @@
  * 2011/02/08 Wiki着手
 
 == ドキュメント ==
- * [wiki:ポリシー]
+ * [ポリシー](https://github.com/lavans/lacoder2/wiki)
  * [wiki:アーキテクチャ概要]
  * [wiki:動かしてみよう]
  * [wiki:アーキテクチャ詳細](optional)
