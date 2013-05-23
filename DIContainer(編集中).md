@@ -1,6 +1,7 @@
 基本的に記述不要。クラスを入れ替えたいときだけ記述すればよい。<br>
 
-
+<pre>
+<code>
 {{{
 #!java
 import com.lavans.luz2.util.BeanManager; // DIコンテナ
@@ -11,39 +12,59 @@ Order order = BeanManager.getBean(Order.class);
 // Order order = BeanManager.getBean(Order.class.toString());
 
 }}}
+</code>
+</pre>
 設定に何もない場合、自動的に渡したクラスのFQDN、この場合は
 com.lavans.ordersystem.Orderでクラスローダーから検索し、インスタンスを作成する。
 ----
 
 ・もしもインスタンス化するクラスを変更したくなった場合はlacoder.xmlに元のクラスのFQDNと差し替えるクラスの対応を書きます。
+<pre>
+<code>
 {{{
 #!xml
 <bean id="com.lavans.ordersystem.Order" class="com.lavans.ordersystem.SecondOrder" />
 }}}
+</pre>
+</code>
 と記述すると
+<pre>
+<code>
 {{{
 #!java
 Order order = BeanManager.getBean(Order.class);
 }}}
+</pre>
+</code>
 で取得するインスタンスがSecondOrderになります。
+
 
 ----
 ・クラス差し替えの為の設定[[br]]
+<pre>
+<code>
 {{{
 #!xml
 <di>
   <bean id="" class=""/>
 </di>
 }}}
-
+</pre>
+</code>
 ----
 ・JUnitでテスト毎にクラスを入れ替える[[br]]
+<pre>
+<code>
 {{{
 #!java
 BeanManager.load("test/com/lavans/ordersystem/service/ServiceTest.xml");
 }}}
+</pre>
+</code>
 と記述すれば、本番用の設定ファイル(lacoder.xml)を読み込んだ上に、単体テスト用の変更点だけ書き換えることができます。[[br]]
 例)テストソース(!ServiceTest.java)と同じディレクトリに設定ファイル(!ServiceTest.xml)を置いた場合、
+</pre>
+</code>
 {{{
 #!java
 	@Before
@@ -51,7 +72,11 @@ BeanManager.load("test/com/lavans/ordersystem/service/ServiceTest.xml");
 		BeanManager.load(this.getClass().getName().replace(".", "/")+".xml");
 	}
 }}}
+</pre>
+</code>
 生成するインスタンスのスコープがSingletonの場合は、設定ファイルを用意せずに入れ替えることが可能です。
+<pre>
+<code>
 {{{
 #!java
 BeanManager.setSingletonInstance(Service.class, new Service(){
@@ -61,6 +86,8 @@ BeanManager.setSingletonInstance(Service.class, new Service(){
 	}
 });
 }}}
+</pre>
+</code>
 このように無名クラスを使ってService#method()が常に例外を生成するように指定することが出来ます。
 
 ----
