@@ -20,7 +20,7 @@ Order order = BeanManager.getBean(Order.class);
 <pre>
 <class="xml">
 
-<bean id="com.lavans.ordersystem.Order" class="com.lavans.ordersystem.SecondOrder" />
+    <bean id="com.lavans.ordersystem.Order" class="com.lavans.ordersystem.SecondOrder" />
 
 </class>
 </pre>
@@ -40,9 +40,9 @@ Order order = BeanManager.getBean(Order.class);
 <pre>
 <class="xml">
 
-<di>
-  <bean id="" class=""/>
-</di>
+    <di>
+      <bean id="" class=""/>
+    </di>
 
 </class>
 </pre>
