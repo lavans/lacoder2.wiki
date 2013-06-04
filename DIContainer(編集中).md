@@ -38,12 +38,10 @@ Order order = BeanManager.getBean(Order.class);
 ----
 ・クラス差し替えの為の設定
 <pre>
-<class="xml">
-
-    <di>
-      <bean id="" class=""/>
-    </di>
-
+<code class="xml">
+    &lt;di&gt;
+      &lt;bean id="" class=""/&gt;
+    &lt;/di&gt;
 </class>
 </pre>
 ----
