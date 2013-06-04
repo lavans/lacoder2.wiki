@@ -20,7 +20,7 @@ Order order = BeanManager.getBean(Order.class);
 <pre>
 <class="xml">
 
-    <bean id="com.lavans.ordersystem.Order" class="com.lavans.ordersystem.SecondOrder" />
+    &lt;bean id="com.lavans.ordersystem.Order" class="com.lavans.ordersystem.SecondOrder" /&gt;
 
 </class>
 </pre>
@@ -29,7 +29,7 @@ Order order = BeanManager.getBean(Order.class);
 <class="java">
 
 Order order = BeanManager.getBean(Order.class);
-}}}
+
 </class>
 </pre>
 で取得するインスタンスがSecondOrderになります。
