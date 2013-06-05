@@ -91,7 +91,7 @@ MVCコントローラーの設定情報を指定します。<br>
 </table>
 
 ### <filter> ###
-親要素:<presentation><br>
+親要素:&lt;presentation&gt;<br>
 <table>
 <tr>
 <th>デフォルト<th>説明</th>
@@ -103,11 +103,11 @@ MVCコントローラーの設定情報を指定します。<br>
 ----
 # <pager>セクション #
 ページャーに関する設定を行います。<br>
-子要素:<rows><rows-select><br>
+子要素:&lt;rows&gt;&lt;rows-select&gt;<br>
 関連:[wiki:MVCコントローラー]
 
 ### <rows> ###
-親要素:<pager><br>
+親要素:&lt;pager&gt;<br>
 <table>
 <tr>
 <th>デフォルト</th>
