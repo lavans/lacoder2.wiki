@@ -16,8 +16,8 @@ DB接続を定義します。<br>
 </table>
 
 ### <connection> ###
-親要素:<database><br>
-子要素:<param><br>
+親要素:&lt;database&gt;<br>
+子要素:&lt;param&gt;<br>
 <table>
 <tr>
 <th>属性</th>
@@ -31,12 +31,12 @@ DB接続を定義します。<br>
 設定例
 <pre>
  <code =class"xml">
-    <lacoder>
-      <database>
-        <connection name#"default">..</connection>
-        <connection name#"second">..</connection>
-      </database>
-    </lacoder>
+    &lt;lacoder&gt;
+      &lt;database&gt;
+        &lt;connection name#"default"&gt;..&lt;/connection&gt;
+        &lt;connection name#"second"&gt;..&lt;/connection&gt;
+      &lt;/database&gt;
+    &lt;/lacoder&gt;
  </code>
 </pre>
 <pre>
