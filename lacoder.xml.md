@@ -42,8 +42,8 @@ DB接続を定義します。<br>
 ```
  <code class="java">
 
-    Connection con # DBManager.getConnection(); // default接続
-    Connection con2 # DBManager.getConnection("second"); // second接続
+    Connection con = DBManager.getConnection(); // default接続
+    Connection con2 = DBManager.getConnection("second"); // second接続
 
  </code>
 ```
