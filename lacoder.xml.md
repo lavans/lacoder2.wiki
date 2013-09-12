@@ -29,25 +29,24 @@ DB接続を定義します。<br>
 <td>コネクション名</td>
 <td>default||DBへの接続を取得する際に使用する名前です。name属性の異なるconnectionを複数記述することで、簡単に複数のDBへの接続を管理することができます。</td>
 設定例
-<pre>
+```
  <code =class"xml">
-    &lt;lacoder&gt;
-      &lt;database&gt;
-        &lt;connection name#"default"&gt;..&lt;/connection&gt;
-        &lt;connection name#"second"&gt;..&lt;/connection&gt;
-      &lt;/database&gt;
-    &lt;/lacoder&gt;
+    <lacoder>
+      <database>
+        <connection name="default">..</connection>
+        <connection name="second">..</connection>
+      </database>
+    </lacoder>
  </code>
-</pre>
-<pre>
+```
+```
  <code class="java">
 
     Connection con # DBManager.getConnection(); // default接続
     Connection con2 # DBManager.getConnection("second"); // second接続
 
  </code>
-</pre>
-
+```
 
 ----
 # <encoding>セクション #
